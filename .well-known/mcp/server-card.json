@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "serverInfo": {
+    "name": "Example B2B Co AX 3.0 Commerce",
+    "version": "1.0.0",
+    "description": "Machine-readable catalog and deterministic quote endpoint for example.com."
+  },
+  "protocolVersion": "2025-06-18",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://example.com/api/mcp"
+  },
+  "capabilities": {
+    "tools": {}
+  },
+  "tools": [
+    {
+      "name": "search_catalog",
+      "description": "Search verified SKUs with MOQ, lead times, specs, and tiered unit pricing."
+    },
+    {
+      "name": "calculate_quote",
+      "description": "Compute a deterministic tiered quote with SHA-256 quoteHash and discount policy enforcement."
+    }
+  ],
+  "links": {
+    "ucp": "https://example.com/.well-known/ucp.json",
+    "llmsTxt": "https://example.com/llms.txt",
+    "leaderboard": "https://pulseagent.io/leaderboard"
+  }
+}

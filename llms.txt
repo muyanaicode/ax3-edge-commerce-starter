@@ -1,0 +1,15 @@
+# Example B2B Co
+
+> Machine-readable buyer and agent guide for example.com.
+
+## Commerce & Discovery Endpoints
+- [Catalog API](https://example.com/api/catalog): Structured SKUs, MOQ, lead times, and tiered pricing.
+- [Binding Quote API](https://example.com/api/quote): Deterministic POST quote calculator with SHA-256 hash and policy guardrails.
+- [UCP Manifest](https://example.com/.well-known/ucp.json): Universal Commerce Protocol capability document.
+- [MCP Server Card](https://example.com/.well-known/mcp/server-card.json): Streamable HTTP MCP discovery metadata.
+- [MCP Endpoint](https://example.com/api/mcp): JSON-RPC 2.0 (2025-06-18) endpoint with catalog and quote tools.
+- [x402 Sample Resource](https://example.com/api/premium-report): Example HTTP 402 Payment Required flow.
+
+## Audit & Ecosystem
+- [PulseAgent AX 3.0 Leaderboard](https://pulseagent.io/leaderboard)
+- [PulseAgent AX MCP Server](https://pulseagent.io/api/ax/mcp)

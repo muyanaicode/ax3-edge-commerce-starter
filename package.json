@@ -1,0 +1,32 @@
+{
+  "name": "ax3-edge-commerce-starter",
+  "version": "1.0.0",
+  "description": "5-minute Cloudflare Worker starter for AX 3.0 B2A agentic commerce: llms.txt, UCP manifest, MCP Server Card, WebMCP script, deterministic quotes, and x402 HTTP 402 example.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "check": "node --check worker.js && node --check tests/worker.test.mjs",
+    "test": "node --test tests/worker.test.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/muyanaicode/ax3-edge-commerce-starter"
+  },
+  "keywords": [
+    "b2a",
+    "agentic-commerce",
+    "mcp",
+    "ucp",
+    "acp",
+    "webmcp",
+    "x402",
+    "cloudflare-workers",
+    "aeo",
+    "geo"
+  ]
+}

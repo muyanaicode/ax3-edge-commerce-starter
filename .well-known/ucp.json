@@ -1,0 +1,30 @@
+{
+  "protocol": "ucp",
+  "version": "1.0",
+  "merchant": {
+    "name": "Example B2B Co",
+    "domain": "example.com",
+    "supportUrl": "https://example.com/contact"
+  },
+  "capabilities": {
+    "catalogSearch": true,
+    "deterministicQuotes": true,
+    "mcpEndpoint": true,
+    "webMcpScript": true,
+    "x402PaywallExample": true
+  },
+  "endpoints": {
+    "llmsTxt": "https://example.com/llms.txt",
+    "catalog": "https://example.com/api/catalog",
+    "quote": "https://example.com/api/quote",
+    "mcp": "https://example.com/api/mcp",
+    "mcpServerCard": "https://example.com/.well-known/mcp/server-card.json",
+    "webMcpScript": "https://example.com/webmcp.js",
+    "x402Sample": "https://example.com/api/premium-report"
+  },
+  "guardrails": {
+    "zeroHallucinationPricing": true,
+    "maxPolicyDiscountPct": 15,
+    "quoteHashAlgorithm": "SHA-256"
+  }
+}

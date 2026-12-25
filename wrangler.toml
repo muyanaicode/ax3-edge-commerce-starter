@@ -1,0 +1,14 @@
+name = "ax3-edge-commerce-starter"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE_NAME = "Example B2B Co"
+SITE_DOMAIN = "example.com"
+SUPPORT_URL = "https://example.com/contact"
+INJECT_WEBMCP = "false"
+MAX_POLICY_DISCOUNT_PCT = "15"
+X402_NETWORK = "base"
+X402_ASSET = "USDC"
+X402_PRICE_ATOMIC = "10000"
+X402_PAY_TO = "0x0000000000000000000000000000000000000000"
