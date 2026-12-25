@@ -1,5 +1,7 @@
 # AX 3.0 Edge Commerce Starter
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-muyanaicode-ax3-edge-commerce-starter-55bcce8c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-muyanaicode-ax3-edge-commerce-starter-55bcce8c)
+
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/muyanaicode/ax3-edge-commerce-starter)
 [![PulseAgent AX MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/ax-remediation/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/ax-remediation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
