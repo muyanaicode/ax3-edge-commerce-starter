@@ -1,0 +1,10 @@
+{
+  "name": "ax3-edge-commerce-starter",
+  "version": "1.0.0",
+  "description": "AX 3.0 B2A agentic commerce edge starter & live keyless PulseAgent AX MCP (catalog search, SHA-256 deterministic quotes, UCP, llms.txt, WebMCP, and x402).",
+  "mcpServers": {
+    "pulseagent-ax": {
+      "httpUrl": "https://pulseagent.io/api/ax/mcp"
+    }
+  }
+}
