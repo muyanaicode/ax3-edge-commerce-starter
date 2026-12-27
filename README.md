@@ -1,6 +1,7 @@
 # AX 3.0 Edge Commerce Starter
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/muyanaicode/ax3-edge-commerce-starter)
+[![ax3-edge-commerce-starter MCP server](https://glama.ai/mcp/servers/muyanaicode/ax3-edge-commerce-starter/badges/score.svg)](https://glama.ai/mcp/servers/muyanaicode/ax3-edge-commerce-starter)
 [![PulseAgent AX MCP connector](https://glama.ai/mcp/connectors/io.pulseagent/ax-remediation/badges/score.svg)](https://glama.ai/mcp/connectors/io.pulseagent/ax-remediation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
